@@ -1,8 +1,7 @@
-# Everything Flux applies on aks-dev-training. Terraform
-# (devops-training-project, landing-zone/k8s/dev/07-flux) points the
-# flux-system Kustomization at this folder; add an app by listing it here.
+# Nothing left for Flux to apply: apache moved to Argo CD (mmirceta/argocd)
+# and Headlamp was removed. Flux itself is removed next by Terraform
+# (devops-training-project, landing-zone/k8s/dev/07-flux); this empty list
+# makes Flux prune Headlamp first, while its controllers still run.
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
-resources:
-  - apache
-  - headlamp
+resources: []
